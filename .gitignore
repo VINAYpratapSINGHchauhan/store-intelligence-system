@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.git/
+*.pyc
+*.pyo
+*.DS_Store
+test.db
+data/videos/*.mp4
